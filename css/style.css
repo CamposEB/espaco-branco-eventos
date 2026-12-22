@@ -27,7 +27,7 @@ nav{margin-left:auto;display:flex;gap:1.1rem}nav a{color:#f3e9cf;text-decoration
 h2{text-align:center;font-size:clamp(2rem,5vw,3.1rem);margin:.3rem 0 2rem}
 .centro{text-align:center}
 .sobre{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;font-size:1.08rem}
-.sobre figure{margin:0}.sobre img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.sobre figure{margin:0}.sobre img{border-radius:18px;width:100%;height:clamp(220px,30vw,340px);aspect-ratio:auto;object-fit:cover;object-position:center 34%}
 figcaption{text-align:center;color:#77683f;margin-top:.5rem}
 .btn-dourado{display:inline-block;background:#171204;color:#f0d48a;padding:.8rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:600;margin-top:.6rem}
 .cards,.eventos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
