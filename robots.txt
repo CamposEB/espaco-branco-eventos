@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+Sitemap: https://espacobrancoeventos.com.br/sitemap.xml
+
+
+
+
